@@ -1,0 +1,12 @@
+# Local environments and IDE files
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Original submission packaging and duplicate copy
+*.zip
+*.rar
+*.docx
+AACoursework_Arman_Arman_25037271/

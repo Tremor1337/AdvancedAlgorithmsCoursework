@@ -1,0 +1,9 @@
+Activity 1.4 Train Ticket Search Result
+---------------------------------------
+Departure station: Alloa
+Destination station: Alton
+Search option: cost
+Cheapest total cost: 302
+Route:
+Alloa -> STIRLING -> Larbert -> Falkirk -> EDINBURGH WAVERLEY -> CARLISLE -> Penrith North Lakes -> Oxenholme Lake District -> Lancaster -> Skipton -> Keighley -> LEEDS -> Pontefract -> DONCASTER -> Retford -> Newark -> NOTTINGHAM -> Grantham -> PETERBOROUGH -> Huntingdon -> St Neots -> STEVENAGE -> London -> Clapham Junction -> Wimbledon -> Woking -> Alton
+Search execution time: 0.000803 seconds
